@@ -1,0 +1,15 @@
+{
+  "name": "calculator-web-ui",
+  "version": "1.0.0",
+  "description": "Basic calculator web application with client-side arithmetic",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "keywords": ["calculator", "static", "spa"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
